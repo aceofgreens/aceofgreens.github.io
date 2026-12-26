@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="583.56pt" height="491.493844pt" viewBox="0 0 583.56 491.493844" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 491.493844 
+L 583.56 491.493844 
+L 583.56 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.5832 280.90275 
+L 564.9768 280.90275 
+Q 569.53008 280.90275 569.53008 276.698283 
+L 569.53008 45.452595 
+Q 569.53008 41.248128 564.9768 41.248128 
+L 18.5832 41.248128 
+Q 14.02992 41.248128 14.02992 45.452595 
+L 14.02992 276.698283 
+Q 14.02992 280.90275 18.5832 280.90275 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #f7f7f7; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 34.51968 167.907698 
+L 219.49668 167.907698 
+Q 222.91164 167.907698 222.91164 164.754348 
+L 222.91164 74.358306 
+Q 222.91164 71.204956 219.49668 71.204956 
+L 34.51968 71.204956 
+Q 31.10472 71.204956 31.10472 74.358306 
+L 31.10472 164.754348 
+Q 31.10472 167.907698 34.51968 167.907698 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #ffffff; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 262.18368 167.907698 
+L 549.04032 167.907698 
+Q 552.45528 167.907698 552.45528 164.754348 
+L 552.45528 74.358306 
+Q 552.45528 71.204956 549.04032 71.204956 
+L 262.18368 71.204956 
+Q 258.76872 71.204956 258.76872 74.358306 
+L 258.76872 164.754348 
+Q 258.76872 167.907698 262.18368 167.907698 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #ffffff; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 262.18368 267.763791 
+L 549.04032 267.763791 
+Q 552.45528 267.763791 552.45528 264.61044 
+L 552.45528 207.850135 
+Q 552.45528 204.696785 549.04032 204.696785 
+L 262.18368 204.696785 
+Q 258.76872 204.696785 258.76872 207.850135 
+L 258.76872 264.61044 
+Q 258.76872 267.763791 262.18368 267.763791 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #ffffff; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 18.5832 475.88491 
+L 564.9768 475.88491 
+Q 569.53008 475.88491 569.53008 471.680443 
+L 569.53008 346.597548 
+Q 569.53008 342.393081 564.9768 342.393081 
+L 18.5832 342.393081 
+Q 14.02992 342.393081 14.02992 346.597548 
+L 14.02992 471.680443 
+Q 14.02992 475.88491 18.5832 475.88491 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #f7f7f7; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 34.51968 462.220392 
+L 282.10428 462.220392 
+Q 285.51924 462.220392 285.51924 459.067041 
+L 285.51924 376.028817 
+Q 285.51924 372.875467 282.10428 372.875467 
+L 34.51968 372.875467 
+Q 31.10472 372.875467 31.10472 376.028817 
+L 31.10472 459.067041 
+Q 31.10472 462.220392 34.51968 462.220392 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #ffffff; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 323.0838 462.220392 
+L 549.04032 462.220392 
+Q 552.45528 462.220392 552.45528 459.067041 
+L 552.45528 376.028817 
+Q 552.45528 372.875467 549.04032 372.875467 
+L 323.0838 372.875467 
+Q 319.66884 372.875467 319.66884 376.028817 
+L 319.66884 459.067041 
+Q 319.66884 462.220392 323.0838 462.220392 
+z
+" clip-path="url(#paa3845f4c5)" style="fill: #ffffff; stroke: #444444; stroke-width: 1.15; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a5a5a" x="32.8122" y="58.805919" transform="rotate(-0 32.8122 58.805919)">UNTRUSTED FRONT-END  (written in Lean — bugs cannot forge proofs)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="127.00818" y="95.953725" transform="rotate(-0 127.00818 95.953725)">1. Parser &amp; Macros</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(77.882805 120.973525)">Reads .lean source</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(58.81018 133.725582)">Expands math shorthands</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(80.096868 146.47764)">Builds syntax tree</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="405.612" y="95.908412" transform="rotate(-0 405.612 95.908412)">2. Elaborator (The Heavy Lifting)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(311.448125 120.973525)">Infers omitted types &amp; algebra rules</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(307.089062 133.725582)">Runs tactics to fill metavariables (?m)</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(328.763312 146.47764)">Outputs a raw, hole-free Expr</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 227.755336 119.556327 
+Q 240.555655 119.556327 251.90253 119.556327 
+" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 247.70253 117.456327 
+L 251.90253 119.556327 
+L 247.70253 121.656327 
+" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="405.612" y="226.762574" transform="rotate(-0 405.612 226.762574)">Human / AI Prover</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(310.294594 242.777047)">Reads open goals &amp; elaborator errors</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(298.080891 255.283872)">Proposes tactics, lemmas, or whole proofs</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 405.612 199.255121 
+Q 405.612 186.829413 405.612 174.403705 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 407.712 195.055121 
+L 405.612 199.255121 
+L 403.512 195.055121 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 403.512 178.603705 
+L 405.612 174.403705 
+L 407.712 178.603705 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a5a5a" x="419.27184" y="189.642362" transform="rotate(-0 419.27184 189.642362)">interactive tactic loop</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 180.7938 285.003927 
+Q 180.7938 311.383569 180.7938 336.253864 
+" style="fill: none; stroke: #444444; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 182.8938 332.053864 
+L 180.7938 336.253864 
+L 178.6938 332.053864 
+" style="fill: none; stroke: #444444; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="167.70312" y="314.254886" transform="rotate(-0 167.70312 314.254886)">raw proof term (Expr)</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 220.635 337.766345 
+Q 220.635 311.386704 220.635 286.348703 
+" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 218.535 290.548703 
+L 220.635 286.348703 
+L 222.735 290.548703 
+" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #444444; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a5a5a" x="233.72568" y="314.254886" transform="rotate(-0 233.72568 314.254886)">reject invalid step</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a5a5a" x="32.8122" y="361.001988" transform="rotate(-0 32.8122 361.001988)">TRUSTED CORE  (sole gatekeeper of mathematical truth)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="158.31198" y="397.624236" transform="rotate(-0 158.31198 397.624236)">3. Lean Kernel (C++)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(88.88873 418.965127)">Tiny, audited type-checker</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(83.84473 431.717185)">Checks raw proof terms only</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(103.454418 444.469242)">Tracks #print axioms</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="436.06206" y="397.624236" transform="rotate(-0 436.06206 397.624236)">4. Verified Outputs</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(368.083435 418.965127)">.olean cache (Lake builds)</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(373.893622 431.717185)">lake comparator checks</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #5a5a5a" transform="translate(359.679747 444.469242)">Independent external kernels</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 290.931818 417.547929 
+Q 302.592887 417.547929 312.800512 417.547929 
+" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 308.600512 415.447929 
+L 312.800512 417.547929 
+L 308.600512 419.647929 
+" style="fill: none; stroke: #444444; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="291.78" y="17.685844" transform="rotate(-0 291.78 17.685844)">Inside the Lean 4 Compiler: Untrusted Front-End vs. Trusted Kernel</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paa3845f4c5">
+   <rect x="7.2" y="29.685844" width="569.16" height="454.608"/>
+  </clipPath>
+ </defs>
+</svg>
