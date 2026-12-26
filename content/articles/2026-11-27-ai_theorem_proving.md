@@ -1,8 +1,8 @@
 ---
-Title: Formal Mathematics, Lean, and AI Theorem Proving
+Title: How Did AI Learn to Do Math?
 Date: 2026-11-27 18:00:00 +0000
 Tags: ai, rl, cs
-Slug: ai_theorem_proving
+Slug: how_did_ai_learn_to_do_math
 ---
 
 For two and a half millennia, mathematical truth has been a social contract: you write an argument in prose and symbols, peers read it, and if no one spots a crack, the theorem enters the canon. Today, a genuinely different way of establishing certainty has moved from niche curiosity to center stage. And that is writing proofs as computer programs checked by proof assistants, with AI models doing much of the construction. We are seeing the end of the romantic era of mathematics, the age of heroes, with mythological figures like Andrew Wiles and Grigori Perelman. Instead, welcome to the large-scale, heavy-duty industrial era of mathematics.
